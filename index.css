@@ -36,7 +36,7 @@ body::before {
 
 /* Swap background image dynamically when hovering over the Commentary section */
 body:has(.group-commentary:hover)::before {
-    background-image: url('img/Subramanya-Upanishad-பொழிப்புரை-cover.jpg');
+    background-image: url('img/Subramanya-Upanishad-commentary.jpg');
 }
 
 header {
